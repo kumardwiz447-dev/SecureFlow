@@ -1,7 +1,6 @@
 # SecureFlow
 
 **AI can build your application in minutes. SecureFlow helps you inspect what it actually shipped.**
-JU Techfest 2026 · CY-02: AI Security Reviewer for Vibe-Coded Websites.
 
 SecureFlow is a security reviewer for AI-generated ("vibe-coded") websites. It has two pages:
 
